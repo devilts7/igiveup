@@ -1,0 +1,9 @@
+services:
+- type: web
+  name: rammerhead
+  env: node
+  plan: free
+  buildCommand: "npm install && npm run build"
+  startCommand: "npm start"
+  envVars:
+    PORT: 10000
